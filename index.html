@@ -1,0 +1,1029 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="XABRI Innovation Network connects people with technology, digital skills, learning and opportunities.">
+  <title>XABRI | Connecting People. Creating Possibilities.</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #080b18;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+   /* XABRI 3D TECHNOLOGY ORB */
+
+.tech-scene {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    perspective: 1000px;
+    min-height: 350px;
+    overflow: hidden;
+}
+
+.tech-orb {
+    width: 220px;
+    height: 220px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.15s ease-out;
+}
+
+.orb-core {
+    position: absolute;
+    inset: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 25%,
+        #c4b5fd,
+        #7c3aed 45%,
+        #17112f 80%);
+    box-shadow:
+        0 0 35px #8b5cf6,
+        inset -10px -10px 30px #080b18;
+    font-size: 75px;
+    font-weight: bold;
+    color: white;
+}
+
+.orb-ring {
+    position: absolute;
+    inset: 0;
+    border: 3px solid #a78bfa;
+    border-radius: 50%;
+    box-shadow: 0 0 20px #8b5cf6;
+}
+
+.ring-one {
+    transform: rotateX(65deg) rotateY(20deg);
+}
+
+.ring-two {
+    transform: rotateY(65deg) rotateX(20deg);
+}
+
+@media (max-width: 600px) {
+    .tech-orb {
+        width: 170px;
+        height: 170px;
+    }
+
+    .orb-core {
+        font-size: 55px;
+    }
+}
+    :root {
+      --purple: #8b5cf6;
+      --blue: #38bdf8;
+      --dark: #080b18;
+      --card: #12182b;
+      --muted: #a5adc3;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1150px;
+      margin: auto;
+    }
+
+    /* NAVIGATION */
+
+    header {
+      background: rgba(8, 11, 24, 0.95);
+      border-bottom: 1px solid #202740;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav {
+      min-height: 75px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: 900;
+      letter-spacing: 2px;
+      background: linear-gradient(90deg, #a78bfa, #38bdf8);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+    }
+
+    .nav-links a {
+      color: #d1d5e5;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--blue);
+    }
+
+    .join-btn {
+      background: linear-gradient(90deg, var(--purple), #397ce8);
+      padding: 11px 20px;
+      border-radius: 7px;
+      color: white !important;
+      font-weight: bold;
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      color: white;
+      border: none;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      padding: 105px 0;
+      background:
+        radial-gradient(circle at 80% 30%, #30205d 0, transparent 35%),
+        radial-gradient(circle at 10% 80%, #102c55 0, transparent 35%),
+        #080b18;
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      align-items: center;
+      gap: 50px;
+    }
+
+    .tag {
+      display: inline-block;
+      color: #c4b5fd;
+      border: 1px solid #59438f;
+      background: #1b1536;
+      padding: 7px 15px;
+      border-radius: 30px;
+      font-size: 12px;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 6vw, 68px);
+      line-height: 1.12;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(90deg, #a78bfa, #38bdf8);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 580px;
+      font-size: 17px;
+      margin-bottom: 30px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+      display: inline-block;
+      padding: 14px 23px;
+      border-radius: 7px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .primary-btn {
+      background: linear-gradient(90deg, var(--purple), #397ce8);
+    }
+
+    .secondary-btn {
+      border: 1px solid #64708e;
+      color: white;
+    }
+
+    .primary-btn:hover,
+    .secondary-btn:hover {
+      transform: translateY(-3px);
+    }
+
+    .hero-card {
+      background: linear-gradient(145deg, #1c2340, #11172b);
+      border: 1px solid #343d62;
+      padding: 35px;
+      border-radius: 20px;
+      box-shadow: 0 20px 70px #0006;
+    }
+
+    .hero-card h2 {
+      font-size: 25px;
+      margin-bottom: 15px;
+    }
+
+    .hero-card p {
+      font-size: 14px;
+    }
+
+    .journey {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 13px;
+      margin-top: 25px;
+    }
+
+    .journey-item {
+      background: #252d4a;
+      padding: 15px;
+      border-radius: 9px;
+      color: #ddd6fe;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    /* GENERAL SECTIONS */
+
+    section {
+      padding: 85px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 45px;
+    }
+
+    .section-title h2 {
+      font-size: 35px;
+      margin-bottom: 12px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+    }
+
+    /* ABOUT */
+
+    .about {
+      background: #0d1222;
+    }
+
+    .about-content {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .about-content p {
+      color: var(--muted);
+      font-size: 16px;
+    }
+
+    .values {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .values span {
+      background: #1a2140;
+      border: 1px solid #303b62;
+      padding: 9px 16px;
+      border-radius: 30px;
+      color: #c4b5fd;
+      font-size: 13px;
+    }
+
+    /* PROGRAMMES */
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid #252e49;
+      padding: 27px;
+      border-radius: 13px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: var(--purple);
+    }
+
+    .card-icon {
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .card h3 {
+      font-size: 19px;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* JOURNEY */
+
+    .journey-section {
+      background: #0d1222;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 15px;
+      text-align: center;
+    }
+
+    .step {
+      background: #171e35;
+      padding: 24px 12px;
+      border-radius: 12px;
+      border-bottom: 3px solid var(--purple);
+    }
+
+    .step strong {
+      display: block;
+      color: #a78bfa;
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .step p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* OPPORTUNITIES */
+
+    .opportunity-links {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .opportunity {
+      background: #171e35;
+      border: 1px solid #293653;
+      padding: 23px;
+      border-radius: 12px;
+    }
+
+    .opportunity h3 {
+      margin-bottom: 8px;
+    }
+
+    .opportunity p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .opportunity a {
+      color: var(--blue);
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    /* CALL TO ACTION */
+
+    .cta {
+      background: linear-gradient(120deg, #35216a, #123b68);
+      text-align: center;
+      border-radius: 18px;
+      padding: 55px 25px;
+    }
+
+    .cta h2 {
+      font-size: 34px;
+      margin-bottom: 12px;
+    }
+
+    .cta p {
+      color: #e1e5f5;
+      margin-bottom: 25px;
+    }
+
+    .cta .primary-btn {
+      background: white;
+      color: #241b48;
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 35px 0;
+      background: #050711;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    footer .logo {
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 850px) {
+      .hero-content {
+        grid-template-columns: 1fr;
+      }
+
+      .cards,
+      .opportunity-links {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .steps {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .menu-btn {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #10162a;
+        padding: 25px;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .hero {
+        padding: 70px 0;
+      }
+
+      .hero-card {
+        padding: 24px;
+      }
+
+      .cards,
+      .opportunity-links {
+        grid-template-columns: 1fr;
+      }
+
+      .steps {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .section-title h2 {
+        font-size: 28px;
+      }
+
+      .cta h2 {
+        font-size: 27px;
+      }
+    }
+    
+/* HERO TEXT ANIMATION */
+
+.hero-content > div:first-child {
+  animation: slideIn 1s ease-out;
+}
+
+.hero-card {
+  animation: floatCard 4s ease-in-out infinite;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* FLOATING HERO CARD */
+
+@keyframes floatCard {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+/* ANIMATED BACKGROUND */
+
+.hero {
+  background-size: 200% 200%;
+  animation: backgroundMove 12s ease infinite;
+}
+
+@keyframes backgroundMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* CARD HOVER EFFECT */
+
+.card {
+  transition: transform 0.4s ease,
+              box-shadow 0.4s ease,
+              border-color 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 35px #8b5cf644;
+}
+
+/* BUTTON ANIMATION */
+
+.primary-btn,
+.secondary-btn {
+  transition: all 0.3s ease;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px #8b5cf655;
+}
+
+/* REDUCE MOTION FOR ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.xabri-meaning {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.xabri-meaning h3 {
+    color: #a78bfa;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.meaning-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+.meaning-grid div {
+    background: #141a32;
+    border: 1px solid #303858;
+    border-radius: 12px;
+    padding: 20px 10px;
+    transition: 0.3s ease;
+}
+
+.meaning-grid div:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+    box-shadow: 0 10px 25px #8b5cf644;
+}
+
+.meaning-grid strong {
+    display: block;
+    font-size: 35px;
+    color: #a78bfa;
+}
+
+.meaning-grid span {
+    display: block;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+@media (max-width: 650px) {
+    .meaning-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <div class="container">
+      <nav>
+        <a href="#" class="logo">XABRI</a>
+      
+
+        <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle navigation">
+          ☰
+        </button>
+
+        <a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="explore.html">Explore</a>
+<a href="platforms.html">Platforms</a>
+<a href="learning.html">Learning</a>
+<a href="opportunities.html">Opportunities</a>
+<a href="community.html">Community</a>
+<a href="contact.html" class="join-btn">Join XABRI</a>>
+<a href="platforms.html">Platforms</a>
+<a href="news.html">Tech News</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+
+        <div>
+          <span class="tag">WELCOME TO XABRI INNOVATION NETWORK</span>
+
+          <h1>
+            Connecting People.<br>
+            <span>Creating Possibilities.</span>
+          </h1>
+
+          <p>
+            Discover technology, develop digital skills, build ideas,
+            connect with professionals and unlock opportunities
+            that can shape your future.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="explore.html" class="primary-btn">Explore XABRI</a>
+            <a href="about.html" class="secondary-btn">Discover Our Vision</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h2>Your Journey Starts Here.</h2>
+
+          <p>
+            Whether you're a beginner, student, creative,
+            developer or professional, there's a place for you
+            in the world of technology.
+          </p>
+
+          <div class="journey">
+            <div class="journey-item">01. Discover</div>
+            <div class="journey-item">02. Learn</div>
+            <div class="journey-item">03. Build</div>
+            <div class="journey-item">04. Connect</div>
+            <div class="journey-item">05. Grow</div>
+          </div>
+        </div>
+
+      </div>
+     <div class="tech-scene">
+    <div class="tech-orb">
+        <div class="orb-ring ring-one"></div>
+        <div class="orb-ring ring-two"></div>
+        <div class="orb-core">X</div>
+    </div>
+</div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+      <div class="container about-content">
+
+        <div class="section-title">
+          <h2>What is XABRI?</h2>
+          <p>Technology should be accessible to everyone.</p>
+        </div>
+
+        <p>
+          XABRI Innovation Network is a proposed technology
+          empowerment initiative designed to connect people
+          with digital knowledge, practical skills, professional
+          communities and opportunities.
+
+          Our goal is to help people move from simply observing
+          technology to confidently using it, creating with it
+          and solving real-world problems.
+        </p>
+
+        <div class="values">
+          <span>Exploration</span>
+          <span>Advancement</span>
+          <span>Building</span>
+          <span>Research</span>
+          <span>Innovation</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROGRAMMES -->
+    <section id="programmes">
+      <div class="container">
+
+        <div class="section-title">
+          <h2>Explore What XABRI Offers</h2>
+          <p>
+            Discover different ways to learn, create,
+            connect and grow through technology.
+          </p>
+        </div>
+
+        <div class="cards">
+
+          <div class="card">
+            <div class="card-icon">💡</div>
+            <h3>Tech Discovery</h3>
+            <p>
+              Explore artificial intelligence, programming,
+              cybersecurity, robotics and other technology fields.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">📚</div>
+            <h3>XABRI Learning</h3>
+            <p>
+              Discover educational resources, practical lessons,
+              tutorials and opportunities to develop digital skills.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🚀</div>
+            <h3>Innovation Lab</h3>
+            <p>
+              Turn your ideas into projects, experiment with
+              technology and develop practical solutions.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🤝</div>
+            <h3>XABRI Connect</h3>
+            <p>
+              Meet professionals, mentors, creatives,
+              developers and other technology enthusiasts.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🌍</div>
+            <h3>Opportunities</h3>
+            <p>
+              Explore scholarships, internships, remote jobs,
+              freelancing and professional development opportunities.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon">🎯</div>
+            <h3>Professional Guidance</h3>
+            <p>
+              Get guidance from experienced professionals
+              as you develop your skills and career.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+<div class="xabri-meaning">
+    <h3>What XABRI Stands For</h3>
+
+    <div class="meaning-grid">
+        <div><strong>X</strong><span>Exploration</span></div>
+        <div><strong>A</strong><span>Advancement</span></div>
+        <div><strong>B</strong><span>Building</span></div>
+        <div><strong>R</strong><span>Research</span></div>
+        <div><strong>I</strong><span>Innovation</span></div>
+    </div>
+</div>
+
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="journey-section">
+      <div class="container">
+
+        <div class="section-title">
+          <h2>The XABRI Journey</h2>
+          <p>A pathway from curiosity to opportunity.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <strong>DISCOVER</strong>
+            <p>Explore technology.</p>
+          </div>
+
+          <div class="step">
+            <strong>LEARN</strong>
+            <p>Develop useful skills.</p>
+          </div>
+
+          <div class="step">
+            <strong>BUILD</strong>
+            <p>Create real projects.</p>
+          </div>
+
+          <div class="step">
+            <strong>CONNECT</strong>
+            <p>Meet professionals.</p>
+          </div>
+
+          <div class="step">
+            <strong>GROW</strong>
+            <p>Access opportunities.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- OPPORTUNITIES -->
+    <section id="opportunities">
+      <div class="container">
+
+        <div class="section-title">
+          <h2>Connect to Opportunities</h2>
+          <p>
+            Discover external platforms that can support
+            your learning and professional journey.
+          </p>
+        </div>
+
+        <div class="opportunity-links">
+
+          <div class="opportunity">
+            <h3>Coursera</h3>
+            <p>Explore online courses and professional certificates.</p>
+            <a href="https://www.coursera.org/" target="_blank" rel="noopener noreferrer">
+              Explore Courses →
+            </a>
+          </div>
+
+          <div class="opportunity">
+            <h3>Fiverr</h3>
+            <p>Explore freelance services and opportunities to offer your skills.</p>
+            <a href="https://www.fiverr.com/" target="_blank" rel="noopener noreferrer">
+              Explore Fiverr →
+            </a>
+          </div>
+
+          <div class="opportunity">
+            <h3>Upwork</h3>
+            <p>Discover freelance projects and professional services.</p>
+            <a href="https://www.upwork.com/" target="_blank" rel="noopener noreferrer">
+              Explore Upwork →
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- JOIN -->
+    <section id="join">
+      <div class="container">
+
+        <div class="cta">
+          <h2>Be Part of Something Bigger.</h2>
+
+          <p>
+            Are you a learner, technology enthusiast,
+            mentor or professional? There's a place for you
+            in the XABRI community.
+          </p>
+
+          <!-- Replace this email with your official XABRI email -->
+          <a href="mailto:yourxabriemail@example.com?subject=Joining%20XABRI"
+             class="primary-btn">
+            Connect With XABRI
+          </a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="logo">XABRI</div>
+
+      <p>Connecting People. Creating Possibilities.</p>
+
+      <p style="margin-top: 12px;">
+        © <span id="year"></span> XABRI Innovation Network.
+        Concept website.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById("navLinks");
+      nav.classList.toggle("active");
+    }
+
+    // Automatically display the current year
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+
+    // Close mobile menu after clicking a link
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        document.getElementById("navLinks").classList.remove("active");
+      });
+    });
+  </script>
+  
+
+     <script>
+const orb = document.querySelector(".tech-orb");
+
+window.addEventListener("scroll", function () {
+    if (!orb) return;
+
+    const scrollPosition = window.scrollY;
+
+    orb.style.transform =
+        `rotateX(${scrollPosition * 0.15}deg)
+         rotateY(${scrollPosition * 0.3}deg)
+         translateY(${scrollPosition * 0.15}px)`;
+});
+</script>
+
+</body>
+</html>

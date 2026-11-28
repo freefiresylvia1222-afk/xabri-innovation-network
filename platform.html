@@ -1,0 +1,518 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Technology Platforms | XABRI Innovation Network</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .platform-intro {
+            max-width: 780px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .platform-card {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .platform-card h3 {
+            color: #ffffff;
+            margin: 0;
+        }
+
+        .platform-card p {
+            line-height: 1.7;
+        }
+
+        .platform-type {
+            display: inline-block;
+            color: #c4b5fd;
+            background: rgba(139, 92, 246, 0.15);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            width: fit-content;
+        }
+
+        .platform-card .primary-btn {
+            margin-top: auto;
+            text-align: center;
+        }
+
+        .guide-step {
+            border-left: 3px solid #8b5cf6;
+            padding: 12px 18px;
+            margin: 15px 0;
+            background: rgba(139, 92, 246, 0.07);
+            border-radius: 0 10px 10px 0;
+        }
+
+        .guide-step h3 {
+            color: #c4b5fd;
+            margin-bottom: 7px;
+        }
+
+        .platform-note {
+            padding: 20px;
+            border: 1px solid rgba(139, 92, 246, 0.4);
+            background: rgba(139, 92, 246, 0.08);
+            border-radius: 14px;
+            line-height: 1.7;
+        }
+
+        .platform-section {
+            scroll-margin-top: 100px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <a href="index.html" class="logo">XABRI</a>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="explore.html">Explore</a>
+                <a href="learning.html">Learning</a>
+                <a href="platforms.html">Platforms</a>
+                <a href="opportunities.html">Opportunities</a>
+                <a href="community.html">Community</a>
+                <a href="contact.html" class="join-btn">Join XABRI</a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="page-hero">
+        <div class="container platform-intro">
+
+            <span class="tag">XABRI PLATFORM GUIDE</span>
+
+            <h1>
+                Discover Platforms.
+                <span>Learn, Connect and Grow.</span>
+            </h1>
+
+            <p>
+                Technology offers many opportunities, but knowing where
+                to start can be difficult. XABRI introduces you to useful
+                digital platforms and explains how they can help you.
+            </p>
+
+            <a href="#platform-list" class="primary-btn">
+                Explore Platforms
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section>
+        <div class="container">
+
+            <div class="platform-intro">
+                <h2>What Are Technology Platforms?</h2>
+
+                <p>
+                    Technology platforms are websites and digital services
+                    that help people learn, work, communicate, create
+                    projects and discover opportunities.
+                </p>
+
+                <p>
+                    You don't need to know everything before getting
+                    started. You can begin with one platform and learn
+                    gradually.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PLATFORM LIST -->
+    <section id="platform-list" class="platform-section dark-section">
+        <div class="container">
+
+            <h2 class="section-title">Explore Useful Platforms</h2>
+
+            <p>
+                Here are some platforms beginners can use to develop
+                their knowledge, skills and professional opportunities.
+            </p>
+
+            <div class="grid-3">
+
+                <!-- COURSERA -->
+                <div class="card platform-card">
+                    <span class="platform-type">ONLINE LEARNING</span>
+                    <h3>Coursera</h3>
+
+                    <p>
+                        Coursera provides online courses in technology,
+                        business, design, data science and many other fields.
+                    </p>
+
+                    <p><strong>How it helps:</strong> Learn new skills
+                    through courses created by universities and organisations.</p>
+
+                    <p><strong>Beginner tip:</strong> Search for a course
+                    related to a skill you want to learn.</p>
+
+                    <a href="https://www.coursera.org/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="primary-btn">
+                        Visit Coursera
+                    </a>
+                </div>
+
+
+                <!-- FREECODECAMP -->
+                <div class="card platform-card">
+                    <span class="platform-type">CODING</span>
+                    <h3>freeCodeCamp</h3>
+
+                    <p>
+                        freeCodeCamp teaches people how to code through
+                        practical lessons and exercises.
+                    </p>
+
+                    <p><strong>How it helps:</strong> Develop programming
+                    skills and practise what you learn.</p>
+
+                    <p><strong>Beginner tip:</strong> Start with
+                    Responsive Web Design if you want to learn HTML and CSS.</p>
+
+                    <a href="https://www.freecodecamp.org/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="primary-btn">
+                        Visit freeCodeCamp
+                    </a>
+                </div>
+
+
+                <!-- W3SCHOOLS -->
+                <div class="card platform-card">
+                    <span class="platform-type">WEB DEVELOPMENT</span>
+                    <h3>W3Schools</h3>
+
+                    <p>
+                        W3Schools provides simple tutorials on HTML,
+                        CSS, JavaScript and other programming technologies.
+                    </p>
+
+                    <p><strong>How it helps:</strong> Understand how websites
+                    are created and how web technologies work.</p>
+
+                    <p><strong>Beginner tip:</strong> Start with the
+                    HTML tutorial and practise the examples.</p>
+
+                    <a href="https://www.w3schools.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="primary-btn">
+                        Visit W3Schools
+                    </a>
+                </div>
+
+
+                <!-- EDX -->
+                <div class="card platform-card">
+                    <span class="platform-type">ONLINE EDUCATION</span>
+                    <h3>edX</h3>
+
+                    <p>
+                        edX offers online courses in technology,
+                        science, business and other subjects.
+                    </p>
+
+                    <p><strong>How it helps:</strong> Explore structured
+                    learning opportunities from universities and institutions.</p>
+
+                    <p><strong>Beginner tip:</strong> Compare course
+                    descriptions before choosing one.</p>
+
+                    <a href="https://www.edx.org/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="primary-btn">
+                        Visit edX
+                    </a>
+                </div>
+
+
+                <!-- MICROSOFT LEARN -->
+                <div class="card platform-card">
+                    <span class="platform-type">TECHNOLOGY SKILLS</span>
+                    <h3>Microsoft Learn</h3>
+
+                    <p>
+                        Microsoft Learn provides learning materials
+                        for software, cloud computing, AI and other technologies.
+                    </p>
+
+                    <p><strong>How it helps:</strong> Develop practical
+                    technical knowledge through learning paths.</p>
+
+                    <p><strong>Beginner tip:</strong> Explore introductory
+                    learning paths before advanced topics.</p>
+
+                    <a href="https://learn.microsoft.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="primary-btn">
+                        Visit Microsoft Learn
+                    </a>
+                </div>
+
+
+                <!-- LINKEDIN -->
+                <div class="card platform-card">
+                    <span class="platform-type">PROFESSIONAL NETWORKING</span>
+                    <h3>LinkedIn</h3>
+
+                    <p>
+                        LinkedIn helps people create professional profiles,
+                        connect with others and discover job opportunities.
+                    </p>
+
+                    <p><strong>How it helps:</strong> Present your skills,
+                    projects and experience to employers and professionals.</p>
+
+                    <p><strong>Beginner tip:</strong> Create a profile
+                    with a clear photograph, headline and skills.</p>
+
+                    <a href="https://www.linkedin.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="primary-btn">
+                        Visit LinkedIn
+                    </a>
+                </div>
+
+
+                <!-- GITHUB -->
+                <div class="card platform-card">
+                    <span class="platform-type">PROJECT BUILDING</span>
+                    <h3>GitHub</h3>
+
+                    <p>
+                        GitHub allows people to store, organise and
+                        collaborate on software projects and code.
+                    </p>
+
+                    <p><strong>How it helps:</strong> Showcase your
+                    coding projects and work with other developers.</p>
+
+                    <p><strong>Beginner tip:</strong> Start by learning
+                    how to create a repository and upload a project.</p>
+
+                    <a href="https://github.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="primary-btn">
+                        Visit GitHub
+                    </a>
+                </div>
+
+
+                <!-- FIVERR -->
+                <div class="card platform-card">
+                    <span class="platform-type">FREELANCING</span>
+                    <h3>Fiverr</h3>
+
+                    <p>
+                        Fiverr is a marketplace where freelancers
+                        offer services to potential clients.
+                    </p>
+
+                    <p><strong>How it helps:</strong> Present services
+                    such as graphic design, website development and video editing.</p>
+
+                    <p><strong>Beginner tip:</strong> Prepare samples
+                    of your work before creating service listings.</p>
+
+                    <a href="https://www.fiverr.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="primary-btn">
+                        Visit Fiverr
+                    </a>
+                </div>
+
+
+                <!-- UPWORK -->
+                <div class="card platform-card">
+                    <span class="platform-type">FREELANCING</span>
+                    <h3>Upwork</h3>
+
+                    <p>
+                        Upwork connects businesses and clients with
+                        freelancers who provide different services.
+                    </p>
+
+                    <p><strong>How it helps:</strong> Discover freelance
+                    projects and apply for work that matches your skills.</p>
+
+                    <p><strong>Beginner tip:</strong> Build a strong
+                    profile and apply carefully to relevant projects.</p>
+
+                    <a href="https://www.upwork.com/"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="primary-btn">
+                        Visit Upwork
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- HOW TO GET STARTED -->
+    <section>
+        <div class="container">
+
+            <h2 class="section-title">How to Get Started as a Beginner</h2>
+
+            <p>
+                You don't need to use all these platforms at once.
+                Follow these simple steps.
+            </p>
+
+            <div class="grid-2">
+
+                <div class="card">
+                    <div class="guide-step">
+                        <h3>Step 1: Identify Your Interest</h3>
+                        <p>
+                            Decide what interests you. It could be
+                            graphic design, web development, cybersecurity,
+                            artificial intelligence or another field.
+                        </p>
+                    </div>
+
+                    <div class="guide-step">
+                        <h3>Step 2: Choose a Learning Platform</h3>
+                        <p>
+                            Find a platform that teaches the skill
+                            you want to develop. Start with beginner lessons.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="guide-step">
+                        <h3>Step 3: Practise What You Learn</h3>
+                        <p>
+                            Don't only watch lessons. Create small
+                            projects and practise your new skills.
+                        </p>
+                    </div>
+
+                    <div class="guide-step">
+                        <h3>Step 4: Connect and Grow</h3>
+                        <p>
+                            Build a portfolio, connect with professionals
+                            and explore opportunities when you are ready.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- IMPORTANT INFORMATION -->
+    <section class="dark-section">
+        <div class="container">
+
+            <div class="platform-note">
+                <h2>Learn Smart. Stay Safe.</h2>
+
+                <p>
+                    Some platforms offer free services while others
+                    charge for courses, certificates or professional services.
+                    Always check the cost before making payments.
+                </p>
+
+                <p>
+                    Never share your password, banking PIN or sensitive
+                    personal information with strangers. Be careful of
+                    people promising guaranteed jobs or earnings.
+                </p>
+
+                <p>
+                    XABRI introduces independent platforms. Their services,
+                    fees and opportunities are managed by those platforms,
+                    not by XABRI.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+    <section>
+        <div class="container">
+            <div class="callout">
+
+                <h2>Your Journey Starts Here</h2>
+
+                <p>
+                    You don't have to know everything today.
+                    Choose a skill, start learning and take one step
+                    towards your future.
+                </p>
+
+                <a href="contact.html" class="primary-btn">
+                    Join XABRI
+                </a>
+
+                <a href="explore.html" class="secondary-btn">
+                    Explore Technology
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+
+<footer>
+    <div class="container">
+        <p>
+            © <span id="year"></span> XABRI Innovation Network.
+            Connecting People. Creating Possibilities.
+        </p>
+    </div>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

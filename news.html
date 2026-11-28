@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech News & Updates | XABRI</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #080d1c;
+            color: #ffffff;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #10172b;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            border-bottom: 1px solid #283451;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            color: #a78bfa;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #a78bfa;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 85px 8%;
+            background: linear-gradient(135deg, #111b3c, #29154e);
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 52px);
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #a78bfa;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: auto;
+            color: #c5cce0;
+        }
+
+        .section {
+            padding: 65px 8%;
+        }
+
+        .section h2 {
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .intro {
+            color: #b7c0d8;
+            margin-bottom: 30px;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 22px;
+        }
+
+        .news-card {
+            background: #121c34;
+            padding: 25px;
+            border: 1px solid #293957;
+            border-radius: 14px;
+            transition: 0.3s;
+        }
+
+        .news-card:hover {
+            transform: translateY(-6px);
+            border-color: #9875ff;
+        }
+
+        .news-card .symbol {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .news-card h3 {
+            color: #b69aff;
+            margin-bottom: 10px;
+        }
+
+        .news-card p {
+            color: #c0c9dd;
+            font-size: 14px;
+        }
+
+        .notice {
+            margin-top: 30px;
+            padding: 20px;
+            background: #17213a;
+            border-left: 4px solid #9875ff;
+            border-radius: 8px;
+            color: #cbd4e8;
+        }
+
+        .cta {
+            text-align: center;
+            padding: 60px 8%;
+            background: #111a32;
+        }
+
+        .cta h2 {
+            margin-bottom: 12px;
+        }
+
+        .cta p {
+            color: #c0c9dd;
+            margin-bottom: 22px;
+        }
+
+        .cta a {
+            display: inline-block;
+            background: linear-gradient(90deg, #7654ed, #3486ed);
+            color: white;
+            padding: 13px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #080d1c;
+            color: #929db5;
+            border-top: 1px solid #26314a;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .section {
+                padding: 45px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">XABRI</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="explore.html">Explore</a>
+            <a href="learning.html">Learning</a>
+            <a href="platforms.html">Platforms</a>
+            <a href="opportunities.html">Opportunities</a>
+            <a href="news.html">Tech News</a>
+            <a href="contact.html">Join XABRI</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Technology <span>News & Updates</span></h1>
+
+        <p>
+            Discover technology developments, new gadgets,
+            artificial intelligence, digital safety and innovations
+            shaping our world.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2>Explore Technology Topics</h2>
+
+    <section class="section">
+    <h2>Latest Technology News</h2>
+
+    <p class="intro">
+        Fresh technology stories collected from trusted
+        news publishers.
+    </p>
+
+    <div id="newsGrid" class="news-grid">
+        <p>Loading the latest news...</p>
+    </div>
+
+    <p id="newsUpdated" class="intro"></p>
+</section>
+
+        <p class="intro">
+            Learn about different areas of technology through
+            simple explanations and useful updates.
+        </p>
+
+        <div class="news-grid">
+
+            <div class="news-card">
+                <div class="symbol">🤖</div>
+                <h3>Artificial Intelligence</h3>
+                <p>
+                    Discover AI tools, how artificial intelligence
+                    works and how people use it in everyday life.
+                </p>
+            </div>
+
+            <div class="news-card">
+                <div class="symbol">📱</div>
+                <h3>New Gadgets</h3>
+                <p>
+                    Explore smartphones, computers, smart devices
+                    and emerging technology products.
+                </p>
+            </div>
+
+            <div class="news-card">
+                <div class="symbol">🔐</div>
+                <h3>Cybersecurity</h3>
+                <p>
+                    Understand online safety, passwords, scams,
+                    privacy and how to protect your devices.
+                </p>
+            </div>
+
+            <div class="news-card">
+                <div class="symbol">💻</div>
+                <h3>Software & Development</h3>
+                <p>
+                    Explore websites, applications, programming
+                    languages and software innovations.
+                </p>
+            </div>
+
+            <div class="news-card">
+                <div class="symbol">🌍</div>
+                <h3>Technology Around the World</h3>
+                <p>
+                    Discover how technology is changing education,
+                    business, healthcare and communities.
+                </p>
+            </div>
+
+            <div class="news-card">
+                <div class="symbol">🚀</div>
+                <h3>Innovation & Opportunities</h3>
+                <p>
+                    Discover new ideas, technology competitions,
+                    learning opportunities and digital projects.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="notice">
+            <strong>Important:</strong> This is the first version
+            of the XABRI Tech News page. These are topic introductions,
+            not live news reports. We will add verified articles,
+            publication dates and trusted sources as the section develops.
+        </div>
+    </section>
+
+    <section class="cta">
+        <h2>Keep Exploring. Keep Growing.</h2>
+        <p>
+            Technology is changing. Stay curious and keep learning
+            with XABRI Innovation Network.
+        </p>
+        <a href="learning.html">Explore Learning</a>
+    </section>
+
+    <footer>
+        <p>© <span id="year"></span> XABRI Innovation Network.</p>
+        <p>Connecting People. Creating Possibilities.</p>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+
+<script>
+async function loadXabriNews() {
+    const grid = document.getElementById("newsGrid");
+    const updated = document.getElementById("newsUpdated");
+
+    try {
+        const response = await fetch("news.json");
+
+        if (!response.ok) {
+            throw new Error("News file unavailable");
+        }
+
+        const data = await response.json();
+
+        if (!data.articles || data.articles.length === 0) {
+            grid.innerHTML = "<p>No news stories are available yet.</p>";
+            return;
+        }
+
+        grid.innerHTML = data.articles.map(article => `
+            <article class="news-card">
+                <p>${article.category}</p>
+                <h3>${article.title}</h3>
+                <p>${article.description}</p>
+                <p>Source: ${article.source}</p>
+                <a href="${article.link}"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                   Read original story →
+                </a>
+            </article>
+        `).join("");
+
+        if (data.updatedAt) {
+            updated.textContent =
+                "Last collection: " +
+                new Date(data.updatedAt).toLocaleString();
+        }
+
+    } catch (error) {
+        grid.innerHTML =
+            "<p>News is temporarily unavailable. Please try again later.</p>";
+    }
+}
+
+loadXabriNews();
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join XABRI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <a href="index.html" class="logo">XABRI</a>
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="platforms.html">Platforms</a>
+                <a href="explore.html">Explore</a>
+                <a href="learning.html">Learning</a>
+                <a href="opportunities.html">Opportunities</a>
+                <a href="community.html">Community</a>
+                <a href="contact.html" class="join-btn">Join XABRI</a>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main>
+<section class="page-hero">
+    <div class="container">
+        <span class="tag">GET INVOLVED</span>
+        <h1>Connect With <span>XABRI.</span></h1>
+        <p>Tell us about yourself and how you would like to participate in the XABRI initiative.</p>
+    </div>
+</section>
+
+<div class="form-error" data-fs-error></div>
+<section>
+    <div class="container">
+       
+<form action="https://formspree.io/f/mljbkgww" method="POST">
+
+    <div class="form-field">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your full name" required>
+    </div>
+
+    <div class="form-field">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email address" required>
+    </div>
+
+    <div class="form-field">
+        <label for="role">I am a</label>
+        <select id="role" name="role" required>
+            <option value="">Select your role</option>
+            <option>Student</option>
+            <option>Beginner</option>
+            <option>Professional</option>
+            <option>Entrepreneur</option>
+            <option>Creative</option>
+            <option>Technology enthusiast</option>
+            <option>Other</option>
+        </select>
+    </div>
+
+    <div class="form-field">
+        <label for="interest">What interests you about XABRI?</label>
+        <select id="interest" name="interest" required>
+            <option value="">Choose your interest</option>
+            <option>Technology learning</option>
+            <option>Web development</option>
+            <option>Graphic and UI/UX design</option>
+            <option>Artificial intelligence</option>
+            <option>Cybersecurity</option>
+            <option>Business and entrepreneurship</option>
+            <option>Innovation and collaboration</option>
+            <option>Opportunities</option>
+            <option>Other</option>
+        </select>
+    </div>
+
+    <div class="form-field">
+        <label for="message">Tell us about yourself (optional)</label>
+        <textarea id="message" name="message"
+                  placeholder="Write your message here"></textarea>
+    </div>
+
+    <input type="hidden" name="_subject"
+           value="New XABRI Registration">
+
+    <button type="submit" class="primary-btn">
+        Submit Registration
+    </button>
+
+</form>
+
+
+
+
+<div class="form-error" data-fs-error></div>
+
+                     
+        </div>
+    </div>
+</section>
+</main>
+
+<footer>
+    <div class="container">
+        <div class="logo">XABRI</div>
+        <p>Connecting People. Creating Possibilities.</p>
+        <p>© <span id="year"></span> XABRI Innovation Network.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+document.getElementById("interestForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    document.getElementById("formMessage").textContent =
+        "This is a preview only. Your details have NOT been sent or saved. A form service or backend is needed before launch.";
+
+    this.reset();
+});
+</script>
+
+</body>
+
+<script>
+    window.formspree = window.formspree || function () {
+        (formspree.q = formspree.q || []).push(arguments);
+    };
+
+    formspree('initForm', {
+        formElement: '#contact-form',
+        formId: 'mljbkgww'
+    });
+</script>
+
+<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+</html>
